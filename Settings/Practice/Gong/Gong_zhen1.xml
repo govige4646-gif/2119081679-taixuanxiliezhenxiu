@@ -1,0 +1,181 @@
+﻿<Gongs><List>
+	<Gong Name="Gong_zhen1_wu">   <!--基础模板 -->
+		<DisplayName>天道归流阵法图録</DisplayName>
+		<Desc>太一门镇派之宝阵法秘籍，精研阵法之道，太一老祖于上古失落之地偶然觅得，因修习艰难故至今无人以此证道。</Desc>
+		<SelectDesc>此功法讲究循序渐进，精研阵法之道，不擅争斗、瓶颈众多且修习艰难。是否要选择修习此功法？</SelectDesc>
+		<FiveBaseNeed>6, 7, 6, 6, 6</FiveBaseNeed>
+		<SkillSetName></SkillSetName>
+		<ElementKind>None</ElementKind>
+		<Skill> <!--chumo jiangdao guanding ciqi kaiguang cuiti bihu-->
+			<li>jiangdao</li>
+			<li>bihu</li>
+			<li>ciqi</li>
+			<li>guanding</li>
+			<li>chumo</li>
+		</Skill>
+		<Stages>
+			<Stage Name="Stage1" Level="3">
+				<DisplayName>练气期</DisplayName>
+				<Desc>修行入门之境界，需下苦功，因此越是聪慧之人，脑海里念头越多，越难过这关。</Desc>
+				<Value>120000</Value>
+				<Necks>
+					<Neck Location="0.3" Kind="Chance">
+						<DisplayName>混沌</DisplayName>
+						<Desc>尝试收摄心神，使念头不再发散，于气海中另辟混沌之境。[color=#D06508]\n此瓶颈悟性越高，越难突破。[/color]</Desc>
+						<CostTime>50</CostTime>
+						<SuccessChange>Intelligence_2_25_5</SuccessChange>
+						<FailedChangeAdd>0.1</FailedChangeAdd>
+					</Neck>
+		
+					<Neck Location="0.6" Kind="Chance">
+						<DisplayName>开辟</DisplayName>
+						<Desc>于混沌之中开辟一方天地，用于内演阵法。[color=#D06508]\n此瓶颈悟性越高，越难突破。[/color]</Desc>
+						<CostTime>300</CostTime>
+						<SuccessChange>Intelligence_2_25_5</SuccessChange>
+						<FailedChangeAdd>0.5</FailedChangeAdd>
+					</Neck>
+					<Neck Location="0.85" Kind="Chance">
+						<DisplayName>自沉</DisplayName>
+						<Desc>内视功夫渐深，于静坐中找寻混浊之气，另其下沉，以成陆地。[color=#D06508]\n此瓶颈气感越低，越难突破。\n突破失败可能会受伤。[/color]</Desc>
+						<CostTime>50</CostTime>
+						<SuccessChange>Qi_1_5_25</SuccessChange>
+						<FailedChangeAdd>0.05</FailedChangeAdd>
+						<Damages>
+							<li PartKind="Meridian" Name="ElixirFieldShock" Rate="0.5"/>
+						</Damages>
+					</Neck>
+					<Neck Location="1" Kind="Chance">
+						<DisplayName>内升</DisplayName>
+						<Desc>于静坐中找寻轻清之气，另其上升，以成天空，自此方能成就一方天地。</Desc>
+						<CostTime>200</CostTime>
+						<SuccessChange>1</SuccessChange>
+						<AddModifier>Gong_Qi</AddModifier>
+					</Neck>
+				</Necks>
+			</Stage>
+			
+			<Stage Name="Stage2" Level="6">
+				<DisplayName>结丹期</DisplayName>
+				<Desc>此乃修行第二重境界，以阵证道混迹红尘。</Desc>
+				<Value>400000</Value>
+				<Necks>
+					<Neck Location="0.1" Kind="Explore">
+						<DisplayName>阴阳</DisplayName>
+						<Desc>尝试沟通天地阴阳之气。</Desc>
+						<ExploreValue>1.2</ExploreValue>
+					</Neck>
+				
+					<Neck Location="0.6" Kind="Work">
+						<DisplayName>三才</DisplayName>
+						<Desc>尝试寻找搜集三才之力。</Desc>
+						<CostTime>300</CostTime>
+						<SuccessChange>1</SuccessChange>
+					</Neck>
+					
+					<Neck Location="0.9" Kind="Work">
+						<DisplayName>四象</DisplayName>
+						<Desc>集四象之力，打开玄关，沟通天地。仙凡自此两别。。[color=#D06508]\n此瓶颈根骨越低，越难突破。[/color]</Desc>
+						<CostTime>175</CostTime>
+						<SuccessChange>Physique_1_5_25</SuccessChange>
+						<FailedChangeAdd>0.15</FailedChangeAdd>
+						<ResourceCost>
+							<Resource kind="Age" value="100"/>
+						</ResourceCost>
+					</Neck>
+					<Neck Location="1" Kind="Gold">
+						<DisplayName>凝丹</DisplayName>
+						<Desc>精气神合一，结成金丹，奠定道基。</Desc>
+						<AddModifier>Gong_Gold</AddModifier>
+					</Neck>
+				</Necks>
+			</Stage>	
+			
+			<Stage Name="Stage3" Level="9">
+				<DisplayName>真丹期</DisplayName>
+				<Desc>修行的第三重境界，阵法一道逆天而行，五道雷劫依序翻倍，抵住天劫，方得逍遥。</Desc>
+				<Value>3000000</Value>
+				<Necks>
+					
+					<Neck Location="0.2" Kind="Thunder">
+						<DisplayName>初劫</DisplayName>
+						<Desc>金丹初成，天降雷劫阻成道。</Desc>
+						<ThunderValue>10000</ThunderValue>
+						<NeckCountdown>4900</NeckCountdown>
+						<AddModifier>Gong_Thunder1</AddModifier>
+					</Neck>
+					
+					<Neck Location="0.3" Kind="Thunder">
+						<DisplayName>再劫</DisplayName>
+						<Desc>天降雷劫阻成道。</Desc>
+						<ThunderValue>20000</ThunderValue>
+						<NeckCountdown>5400</NeckCountdown>
+						<AddModifier>Gong_Thunder1</AddModifier>
+					</Neck>
+					
+					<Neck Location="0.5" Kind="Thunder">
+						<DisplayName>三劫</DisplayName>
+						<Desc>天降雷劫阻成道。</Desc>
+						<ThunderValue>40000</ThunderValue>
+						<NeckCountdown>5900</NeckCountdown>
+						<AddModifier>Gong_Thunder1</AddModifier>
+					</Neck>
+					
+					<Neck Location="0.7" Kind="Thunder">
+						<DisplayName>四劫</DisplayName>
+						<Desc>天降雷劫阻成道。</Desc>
+						<ThunderValue>80000</ThunderValue>
+						<NeckCountdown>6400</NeckCountdown>
+						<AddModifier>Gong_Thunder1</AddModifier>
+					</Neck>
+					
+					<Neck Location="0.9" Kind="Thunder">
+						<DisplayName>五劫</DisplayName>
+						<Desc>天降雷劫阻成道。</Desc>
+						<ThunderValue>160000</ThunderValue>
+						<NeckCountdown>6900</NeckCountdown>
+						<AddModifier>Gong_Thunder1</AddModifier>
+					</Neck>
+				</Necks>
+			</Stage>
+			
+			
+			<Stage Name="Stage4" Level="12">
+				<DisplayName>大乘期</DisplayName>
+				<Desc>修行的第四重境界，需再入红尘证道，解脱肉身，飞升成仙。</Desc>
+				<Value>6560000</Value>
+				<Necks>
+					<Neck Location="0.3" Kind="Work">
+						<DisplayName>成凡</DisplayName>
+						<Desc>再入凡尘。</Desc>
+						<SuccessChange>0.4</SuccessChange>
+						<ItemCost>
+							<Item name="Item_EarthEssence"/>
+						</ItemCost>
+					</Neck>
+					<Neck Location="0.5" Kind="Work">
+						<DisplayName>返璞</DisplayName>
+						<Desc>自舍寿元。[color=#D06508]\n突破此瓶颈会大损寿元，需要注意。[/color]</Desc>						
+						<SuccessChange>1</SuccessChange>
+						<ResourceCost>
+							<Resource kind="Age" value="365"/>
+						</ResourceCost>
+					</Neck>
+					
+					<Neck Location="0.7" Kind="Work">
+						<DisplayName>归真</DisplayName>
+						<Desc>历尽艰辛试图感动天地，一旦过此关，将直面天劫。[color=#D06508]\n此瓶颈很难突破，且无经验加成。[/color]</Desc>						
+						<SuccessChange>0.1</SuccessChange>
+					</Neck>
+					
+					<Neck Location="1" Kind="God">
+						<DisplayName>飞升</DisplayName>
+						<Desc>天地间反噬到来，度过劫难仙途在望，反之灰飞烟灭。[color=#D06508]\n此劫威力巨大，需做好万全准备再行突破。[/color]</Desc>
+						<ThunderValue>3000000</ThunderValue>
+						<NeckCountdown>3000</NeckCountdown>
+						<AddModifier>Gong_Thunder3</AddModifier>
+					</Neck>
+				</Necks>
+			</Stage>
+		</Stages>
+	</Gong>
+</List></Gongs>

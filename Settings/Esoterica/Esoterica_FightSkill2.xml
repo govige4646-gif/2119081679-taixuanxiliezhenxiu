@@ -1,0 +1,73 @@
+<Esotericas><List>
+
+	<Esoterica Name="FightSkillEsoterica_1_1">
+		<DisplayName>真先天罡气</DisplayName>
+		<Icon>res/Sprs/ui/icon_shufa</Icon>
+		<StarLevel>0</StarLevel>
+		<Difficulty>3</Difficulty>
+		<Desc>修行者的入门法术，将真气凝聚于掌心向目标发出即可。</Desc>
+		<GLevel>Qi</GLevel>
+		<Element>None</Element>
+		<Type>Skill</Type>
+		<EffectDesc>[size=10][color=#D06508]习得秘术：真先天罡气[/color][/size]</EffectDesc>
+		<Skills>
+			<li>DamageSkill_1_2</li>
+		</Skills>
+	</Esoterica> 
+	
+	<!--
+	<Esoterica Name="Gong12_Esoterica_1_1">
+		<DisplayName>洗髓</DisplayName>
+		<Icon>res/Sprs/ui/icon_jichu</Icon>
+		<StarLevel>1</StarLevel>
+		<Difficulty>3</Difficulty>
+		<Desc>阵修福利，五维加一。</Desc>
+		<GLevel>Qi</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>阵修福利，五维加一。</EffectDesc>
+	</Esoterica>
+	-->
+	
+	<Esoterica Name="Gong12_Esoterica_1_2">
+		<DisplayName>阵法强化</DisplayName>
+		<Icon>res/Sprs/ui/icon_jichu</Icon>
+		<StarLevel>1</StarLevel>
+		<Difficulty>3</Difficulty>
+		<Desc>突破阵法等级上限。</Desc>
+		<GLevel>Qi</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>阵法强化。</EffectDesc>
+		<Modifier>41a29da9794d654c64f7</Modifier>
+
+	</Esoterica>
+	
+		<Esoterica Name="Gong12_Esoterica_1_3">
+		<DisplayName>负荷强化</DisplayName>
+		<Icon>res/Sprs/ui/icon_jichu</Icon>
+		<StarLevel>1</StarLevel>
+		<Difficulty>3</Difficulty>
+		<Desc>阵法负荷强化。</Desc>
+		<GLevel>Qi</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>阵法负荷强化效果大。</EffectDesc>
+		<Modifier>992ba377-8f6c-4649-82f8-a33b199d3e01</Modifier>
+	</Esoterica>
+	
+	<Esoterica Name="Gong12_Esoterica_1_4">
+		<DisplayName>阵法规模强化</DisplayName>
+		<Icon>res/Sprs/ui/icon_jichu</Icon>
+		<StarLevel>1</StarLevel>
+		<Difficulty>3</Difficulty>
+		<Desc>阵法规模强化。</Desc>
+		<GLevel>Qi</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>阵法规模效果大。</EffectDesc>
+		<Modifier>0816365f-4e33-497a-b9ba-5e43cba93784</Modifier>
+	</Esoterica>
+	
+	
+</List></Esotericas>

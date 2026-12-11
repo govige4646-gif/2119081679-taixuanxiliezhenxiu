@@ -1,0 +1,110 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ModifierDefs>
+  <List>
+    <Modifier Name="41a29da9794d654c64f7">
+      <DisplayName>阵法强化</DisplayName>
+      <Desc>阵法等级上限强化</Desc>
+      <MaxStack>0</MaxStack>
+      <Duration>-1</Duration>
+      <BaseFive>0,0,0,0,0</BaseFive>
+      <OtherWorld>0</OtherWorld>
+      <Skills>
+        <li Name="Zhen" Level="0" LevelOver="5" Type="2" />
+      </Skills>
+      <CustItemType>Esoterica</CustItemType>
+    </Modifier>
+  </List>
+  
+   <List>
+		<Modifier Name="41a29da9794d654c64f8">
+		  <DisplayName>阵法再强化效果</DisplayName>
+		  <Desc>阵法再强化效果</Desc>
+		  <MaxStack>0</MaxStack>
+		  <Duration>-1</Duration>
+		  <BaseFive>0,0,0,0,0</BaseFive>
+		  <OtherWorld>0</OtherWorld>
+		  <Skills>
+			<li Name="Zhen" Level="0" LevelOver="10" Type="2" />
+		  </Skills>
+		  <CustItemType>Esoterica</CustItemType>
+		</Modifier>
+	</List>
+  
+	<Modifier Name="78cc3f74-a2c0-45db-9d1b-eae8af50b56b">
+      <DisplayName>阵法负荷效果小</DisplayName>
+      <Desc>阵法负荷效果阵法负荷效果</Desc>
+      <MaxStack>0</MaxStack>
+      <Duration>1</Duration>
+      <BaseFive>0,0,0,0,0</BaseFive>
+      <OtherWorld>0</OtherWorld>
+      <Properties>
+        <li Name="NpcFight_ZhenEnginePower" AddP="0" AddV="0" BAddP="0" BAddV="2" Type="3" />
+      </Properties>
+      <CustItemType>Esoterica</CustItemType>
+    </Modifier>
+	
+	<Modifier Name="a549352c-6f86-4b9a-9453-3cc1c8e5f0c2">
+      <DisplayName>阵法负荷效果中</DisplayName>
+      <Desc>阵法负荷效果阵法负荷效果</Desc>
+      <MaxStack>0</MaxStack>
+      <Duration>2</Duration>
+      <BaseFive>0,0,0,0,0</BaseFive>
+      <OtherWorld>0</OtherWorld>
+      <Properties>
+        <li Name="NpcFight_ZhenEnginePower" AddP="0" AddV="0" BAddP="0" BAddV="4" Type="3" />
+      </Properties>
+      <CustItemType>Esoterica</CustItemType>
+    </Modifier>
+	
+	<Modifier Name="992ba377-8f6c-4649-82f8-a33b199d3e01">
+      <DisplayName>阵法负荷效果大</DisplayName>
+      <Desc>阵法负荷效果阵法负荷效果</Desc>
+      <MaxStack>0</MaxStack>
+      <Duration>4</Duration>
+      <BaseFive>0,0,0,0,0</BaseFive>
+      <OtherWorld>0</OtherWorld>
+      <Properties>
+        <li Name="NpcFight_ZhenEnginePower" AddP="0" AddV="0" BAddP="0" BAddV="6" Type="3" />
+      </Properties>
+      <CustItemType>Esoterica</CustItemType>
+    </Modifier>
+	
+	<Modifier Name="d27c3504-795c-47b8-95d4-35361c6a374a">
+      <DisplayName>阵法规模效果小</DisplayName>
+      <Desc>阵法规模效果阵法规模效果</Desc>
+      <MaxStack>0</MaxStack>
+      <Duration>1</Duration>
+      <BaseFive>0,0,0,0,0</BaseFive>
+      <OtherWorld>0</OtherWorld>
+      <Properties>
+        <li Name="NpcFight_ZhenKeyPointNum" AddP="0" AddV="0" BAddP="0" BAddV="1" Type="3" />
+      </Properties>
+      <CustItemType>Esoterica</CustItemType>
+    </Modifier>
+	
+	<Modifier Name="fc833949-297a-488d-8033-9eb93798e670">
+      <DisplayName>阵法规模效果中</DisplayName>
+      <Desc>阵法规模效果阵法规模效果</Desc>
+      <MaxStack>0</MaxStack>
+      <Duration>2</Duration>
+      <BaseFive>0,0,0,0,0</BaseFive>
+      <OtherWorld>1</OtherWorld>
+      <Properties>
+        <li Name="NpcFight_ZhenKeyPointNum" AddP="0" AddV="0" BAddP="0" BAddV="2" Type="3" />
+      </Properties>
+      <CustItemType>Esoterica</CustItemType>
+    </Modifier>
+	
+	<Modifier Name="0816365f-4e33-497a-b9ba-5e43cba93784">
+      <DisplayName>阵法规模效果大</DisplayName>
+      <Desc>阵法规模强化效果大</Desc>
+      <MaxStack>0</MaxStack>
+      <Duration>3</Duration>
+      <BaseFive>0,0,0,0,0</BaseFive>
+      <OtherWorld>0</OtherWorld>
+      <Properties>
+        <li Name="NpcFight_ZhenKeyPointNum" AddP="0" AddV="0" BAddP="0" BAddV="3" Type="3" />
+      </Properties>
+      <CustItemType>Esoterica</CustItemType>
+    </Modifier>
+</ModifierDefs>

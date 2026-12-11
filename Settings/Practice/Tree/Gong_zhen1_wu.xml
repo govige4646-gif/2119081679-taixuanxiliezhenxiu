@@ -1,0 +1,597 @@
+﻿<SkillTree><List>	
+	<Node Name="Gong_zhen1_wu_a0" Gong="Gong_zhen1_wu">
+		<Esoterica>Magic_BuidPuppet</Esoterica>
+		<DisplayName>赋灵术</DisplayName>
+		<Level>Qi</Level>
+		<Index>0</Index>
+	<!--	<Layers>
+			<li>Gong1_a1_2</li>
+			<li>Gong1_a1_3</li>
+		</Layers>-->
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<PreUnit>
+		<!--	<li></li>-->
+		</PreUnit>
+		<MutexUnit>
+		<!--	<li></li>-->
+		</MutexUnit>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<Skills>
+			<!--<li Name="" Level="1"/>-->
+		</Skills>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+	
+	<Node Name="Gong_zhen1_wu_Gong1_a1" Gong="Gong_zhen1_wu">
+		<Esoterica>Magic_Healing_Damage_1</Esoterica>
+		<DisplayName>化伤术</DisplayName>
+		<Level>Qi</Level>
+		<Index>1</Index>
+	<!--	<Layers>
+			<li>Gong1_a1_2</li>
+			<li>Gong1_a1_3</li>
+		</Layers>-->
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<PreUnit>
+		<!--	<li></li>-->
+		</PreUnit>
+		<MutexUnit>
+		<!--	<li></li>-->
+		</MutexUnit>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<Skills>
+			<!--<li Name="" Level="1"/>-->
+		</Skills>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+	
+	<Node Name="Gong_zhen1_wu_Gong1_a6" Gong="Gong_zhen1_wu">
+		<Esoterica>FightSkillEsoterica_1_1</Esoterica>
+		<DisplayName>先天罡气</DisplayName>
+		<Level>Qi</Level>
+		<Index>6</Index>
+		<Line>0,0,0,0,1,0,1,0</Line>
+		<PreUnit>
+		<!--	<li></li>-->
+		</PreUnit>
+		<MutexUnit>
+		<!--	<li></li>-->
+		</MutexUnit>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<Skills>
+			<!--<li Name="" Level="1"/>-->
+		</Skills>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+	
+	<Node Name="Gong_zhen1_wu_a3" Gong="Gong_zhen1_wu">
+		<Level>Qi</Level>
+		<Index>3</Index>
+		<Line>0,0,0,0,0,1,2,0</Line>	
+	</Node>
+	
+	<Node Name="Gong_zhen1_wu_a4" Gong="Gong_zhen1_wu">
+		<Esoterica>Gong12_Esoterica_1_4</Esoterica>
+		<DisplayName>阵法规模强化</DisplayName> <!--通符书-->
+		<Level>Qi</Level>
+		<Index>4</Index>
+	<!--	<Layers>
+			<li>Gong1_a1_2</li>
+			<li>Gong1_a1_3</li>
+		</Layers>-->
+		<Line>0,0,0,0,1,1,2,1</Line>
+		<PreUnit>
+		<!--	<li></li>-->
+		</PreUnit>
+		<MutexUnit>
+		<!--	<li></li>-->
+		</MutexUnit>
+		<!-- <FiveBase>1,1,1,1,1</FiveBase> -->
+		<Skills>
+			<!--<li Name="" Level="1"/>-->
+		</Skills>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+	
+	<Node Name="Gong_zhen1_wu_a5" Gong="Gong_zhen1_wu">
+		<Level>Qi</Level>
+		<Index>5</Index>
+		<Line>0,0,0,0,0,0,2,1</Line>	
+	</Node>
+	
+	
+	
+	
+	<Node Name="Gong_zhen1_wu_b0" Gong="Gong_zhen1_wu">
+		<Esoterica>Magic_AbsorbLing_Aoe_1</Esoterica>
+		<DisplayName>灵息诀</DisplayName>
+		<Level>Dan1</Level>
+		<Index>0</Index>
+	<!--	<Layers>
+			<li>Gong1_a1_2</li>
+			<li>Gong1_a1_3</li>
+		</Layers>-->
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<PreUnit>
+		<!--	<li></li>-->
+		</PreUnit>
+		<MutexUnit>
+		<!--	<li></li>-->
+		</MutexUnit>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<Skills>
+			<!--<li Name="" Level="1"/>-->
+		</Skills>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+	
+	<Node Name="Gong_zhen1_wu_b3" Gong="Gong_zhen1_wu">
+		<Esoterica>Gong12_Esoterica_1_2</Esoterica>
+		<DisplayName>阵法强化</DisplayName> <!--剑符录-->
+		<Level>Dan1</Level>
+		<Index>3</Index>
+		
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<PreUnit>
+		<!--	<li></li>-->
+		</PreUnit>
+		<MutexUnit>
+		<!--	<li></li>-->
+		</MutexUnit>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<Skills>
+			<!--<li Name="" Level="1"/>-->
+		</Skills>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+	
+	<!--神剑符 不知为何上限只能加一次
+	<Node Name="Gong_zhen1_wuGong12_b3_1" Gong="Gong_zhen1_wu">
+		<Esoterica>Gong12_Esoterica_1_3</Esoterica>
+		<DisplayName>阵法再强化</DisplayName> 
+		<Level>None</Level>
+	</Node>
+	-->
+	<Node Name="Gong_zhen1_wuGong12_b4" Gong="Gong_zhen1_wu">
+		<Esoterica>Esoterica_ZhenFa_8</Esoterica>
+		<DisplayName>河洛先天神阵：坤地篇</DisplayName> <!--玄符录-->
+		<Level>Dan1</Level>
+		<Index>4</Index>
+		<Layers>
+			<li>Gong_zhen1_wuGong12_b4_1</li>
+		</Layers>
+		<Line>0,0,0,0,1,0,2,0</Line>
+		<PreUnit>
+		<!--	<li></li>-->
+		</PreUnit>
+		<MutexUnit>
+		<!--	<li></li>-->
+		</MutexUnit>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<Skills>
+			<li Name="Zhen" Level="20"/>
+		</Skills>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+	
+	
+	<Node Name="Gong_zhen1_wuGong12_b4_1" Gong="Gong_zhen1_wu">
+		<Esoterica>Esoterica_ZhenFa_7</Esoterica>
+		<DisplayName>河洛先天神阵：乾天篇</DisplayName> <!--天玄符-->
+		<Level>None</Level>
+	</Node>
+	
+	<Node Name="Gong_zhen1_wuGong12_b5" Gong="Gong_zhen1_wu">
+		<Esoterica>Esoterica_ZhenFa_9</Esoterica>
+		<DisplayName>河洛先天神阵：震雷篇</DisplayName> <!--咒符录-->
+		<Level>Dan1</Level>
+		<Index>5</Index>
+		<Layers>
+			<li>Gong_zhen1_wuGong12_b5_1</li>
+		</Layers>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<PreUnit>
+		<!--	<li></li>-->
+		</PreUnit>
+		<MutexUnit>
+		<!--	<li></li>-->
+		</MutexUnit>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<Skills>
+			<li Name="Zhen" Level="20"/>
+		</Skills>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+	
+	<Node Name="Gong_zhen1_wuGong12_b5_1" Gong="Gong_zhen1_wu">
+		<Esoterica>Esoterica_ZhenFa_10</Esoterica>
+		<DisplayName>河洛先天神阵：巽风篇</DisplayName> <!--神咒符-->
+		<Level>None</Level>
+	</Node>
+	
+	
+	
+	
+	<Node Name="Gong_zhen1_wuGong12_c0" Gong="Gong_zhen1_wu">
+		<Esoterica>Magic_ClosedDoor_1</Esoterica>
+		<DisplayName>入定之术</DisplayName>
+		<Level>Dan2</Level>
+		<Index>0</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<PreUnit>
+		<!--	<li></li>-->
+		</PreUnit>
+		<MutexUnit>
+		<!--	<li></li>-->
+		</MutexUnit>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<Skills>
+			<!--<li Name="" Level="1"/>-->
+		</Skills>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+	
+	
+	<Node Name="Gong_zhen1_wuGong12_c1" Gong="Gong_zhen1_wu">
+		<Esoterica>Magic_PrayForWeather</Esoterica>
+		<DisplayName>祈天经</DisplayName>
+		<Level>Dan2</Level>
+		<Index>1</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<PreUnit>
+		<!--	<li></li>-->
+		</PreUnit>
+		<MutexUnit>
+		<!--	<li></li>-->
+		</MutexUnit>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<Skills>
+			<!--<li Name="" Level="1"/>-->
+		</Skills>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+	
+	<Node Name="Gong_zhen1_wuGong12_c3" Gong="Gong_zhen1_wu">
+		<Level>Dan2</Level>
+		<Index>3</Index>
+		<Line>0,0,0,0,0,1,2,0</Line>	
+	</Node>
+	
+	<Node Name="Gong_zhen1_wuGong12_c4" Gong="Gong_zhen1_wu">
+		<Esoterica>Esoterica_ZhenFa_6</Esoterica>
+		<DisplayName>河洛先天神阵：总纲篇</DisplayName> <!--通天符法-->
+		<Level>Dan2</Level>
+		<Index>4</Index>
+		<Line>0,0,0,0,1,1,2,1</Line>
+		<PreUnit>
+		<!--	<li></li>-->
+		</PreUnit>
+		<MutexUnit>
+		<!--	<li></li>-->
+		</MutexUnit>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<Skills>
+			<li Name="Zhen" Level="20"/>
+		</Skills>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+	
+	<Node Name="Gong_zhen1_wuGong12_c5" Gong="Gong_zhen1_wu">
+		<Level>Dan2</Level>
+		<Index>5</Index>
+		<Line>0,0,0,0,0,0,2,1</Line>	
+	</Node>
+	<!-- 右边列-->
+	<Node Name="Gong_zhen1_wu_a8" Gong="Gong_zhen1_wu">
+		<Esoterica>Gong12_Esoterica_9</Esoterica>
+		<DisplayName>云气汇流</DisplayName>
+		<Level>Qi</Level>
+		<Index>8</Index>
+	<!--	<Layers>
+			<li>Gong1_a1_2</li>
+			<li>Gong1_a1_3</li>
+		</Layers>-->
+		<Line>0,0,0,0,1,0,2,0</Line>
+		<PreUnit>
+		<!--	<li></li>-->
+		</PreUnit>
+		<MutexUnit>
+		<!--	<li></li>-->
+		</MutexUnit>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<Skills>
+			<!--<li Name="" Level="1"/>-->
+		</Skills>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+	
+	<Node Name="Gong_zhen1_wuGong12_b8" Gong="Gong_zhen1_wu">
+		<Esoterica>Gong12_Esoterica_10</Esoterica>
+		<DisplayName>结云经</DisplayName>
+		<Level>Dan1</Level>
+		<Index>8</Index>
+		<Line>0,0,0,0,1,0,2,0</Line>
+		<PreUnit>
+		<!--	<li></li>-->
+		</PreUnit>
+		<MutexUnit>
+		<!--	<li></li>-->
+		</MutexUnit>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<Skills>
+			<!--<li Name="" Level="1"/>-->
+		</Skills>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+	
+	<Node Name="Gong_zhen1_wuGong12_c8" Gong="Gong_zhen1_wu">
+		<Esoterica>Gong12_Esoterica_11</Esoterica>
+		<DisplayName>天真论</DisplayName>
+		<Level>Dan2</Level>
+		<Index>8</Index>
+		<Line>0,0,0,0,1,0,2,0</Line>
+		<PreUnit>
+		<!--	<li></li>-->
+		</PreUnit>
+		<MutexUnit>
+		<!--	<li></li>-->
+		</MutexUnit>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<Skills>
+			<!--<li Name="" Level="1"/>-->
+		</Skills>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+	
+	
+	<Node Name="Gong_zhen1_wuGong12_d3" Gong="Gong_zhen1_wu">
+		<Esoterica>Esoterica_ZhenFa_12</Esoterica>
+		<DisplayName>河洛先天神阵：离火篇</DisplayName> <!--无上神符-->
+		<Level>God</Level>
+		<Index>3</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<PreUnit>
+		<!--	<li></li>-->
+		</PreUnit>
+		<MutexUnit>
+		<!--	<li></li>-->
+		</MutexUnit>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<Skills>
+			<!--<li Name="" Level="1"/>-->
+		</Skills>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+	
+	<Node Name="Gong_zhen1_wuGong12_d4" Gong="Gong_zhen1_wu">
+		<Esoterica>Esoterica_ZhenFa_13</Esoterica>
+		<DisplayName>河洛先天神阵：艮山篇</DisplayName> <!--借天符-->
+		<Level>God</Level>
+		<Index>4</Index>
+		<Layers>
+			<li>Gong12_d4_1</li>
+		</Layers>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<PreUnit>
+		<!--	<li></li>-->
+		</PreUnit>
+		<MutexUnit>
+		<!--	<li></li>-->
+		</MutexUnit>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<Skills>
+			<!--<li Name="" Level="1"/>-->
+		</Skills>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+	
+	<Node Name="Gong_zhen1_wuGong12_d4_1" Gong="Gong_zhen1_wu">
+		<Esoterica>Esoterica_ZhenFa_15</Esoterica>
+		<DisplayName>河洛先天神阵：魔帝真解</DisplayName>  <!--遮天符-->
+		<Level>None</Level>
+	</Node>
+	
+	
+	<Node Name="Gong_zhen1_wuGong12_d5" Gong="Gong_zhen1_wu">
+		<Esoterica>Esoterica_ZhenFa_14</Esoterica>
+		<DisplayName>河洛先天神阵：兑泽篇</DisplayName>	<!--云行法-->
+		<Level>God</Level>
+		<Index>5</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<PreUnit>
+		<!--	<li></li>-->
+		</PreUnit>
+		<MutexUnit>
+		<!--	<li></li>-->
+		</MutexUnit>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<Skills>
+			<!--<li Name="" Level="1"/>-->
+		</Skills>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+	
+	
+	<Node Name="Gong_zhen1_wuGong12_d8" Gong="Gong_zhen1_wu">
+		<Esoterica>Esoterica_ZhenFa_16</Esoterica>
+		<DisplayName>天道化阵：日月之道</DisplayName>	<!--东木分神书-->
+		<Level>God</Level>
+		<Index>8</Index>
+		<Layers>
+			<li>Gong_zhen1_wuGong12_d8_1</li>
+			<li>Gong_zhen1_wuGong12_d8_2</li>
+			<li>Gong_zhen1_wuGong12_d8_3</li>
+			<li>Gong_zhen1_wuGong12_d8_4</li>
+			<li>Gong_zhen1_wuGong12_d8_5</li>
+		</Layers>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<PreUnit>
+		<!--	<li></li>-->
+		</PreUnit>
+		<MutexUnit>
+		<!--	<li></li>-->
+		</MutexUnit>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<Skills>
+			<li Name="Zhen" Level="20"/>
+		</Skills>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+	
+	
+	<Node Name="Gong_zhen1_wuGong12_d8_1" Gong="Gong_zhen1_wu">
+		<Esoterica>Esoterica_ZhenFa_17</Esoterica>
+		<DisplayName>天道化阵：阴阳之道</DisplayName>	<!--东木分神书-->
+		<Level>None</Level>
+	</Node>
+	
+	<Node Name="Gong_zhen1_wuGong12_d8_2" Gong="Gong_zhen1_wu">
+		<Esoterica>Esoterica_ZhenFa_18</Esoterica>
+		<DisplayName>天道化阵：宇宙之道</DisplayName>	<!--东木分神书-->
+		<Level>None</Level>
+	</Node>
+	
+	<Node Name="Gong_zhen1_wuGong12_d8_3" Gong="Gong_zhen1_wu">
+		<Esoterica>Esoterica_ZhenFa_19</Esoterica>
+		<DisplayName>天道化阵：始终之道</DisplayName>	<!--东木分神书-->
+		<Level>None</Level>
+	</Node>
+	
+	<Node Name="Gong_zhen1_wuGong12_d8_4" Gong="Gong_zhen1_wu">
+		<Esoterica>Esoterica_ZhenFa_20</Esoterica>
+		<DisplayName>天道化阵：生灭之道</DisplayName>	<!--东木分神书-->
+		<Level>None</Level>
+	</Node>
+	
+	<Node Name="Gong_zhen1_wuGong12_d8_5" Gong="Gong_zhen1_wu">
+		<Esoterica>Esoterica_ZhenFa_21</Esoterica>
+		<DisplayName>天道化阵：造化之道</DisplayName>	<!--东木分神书-->
+		<Level>None</Level>
+	</Node>
+	
+	<Node Name="Gong_zhen1_wuGong12_d9" Gong="Gong_zhen1_wu">
+		<Level>God</Level>
+		<Index>9</Index>
+		<Line>0,2,0,1,0,0,0,0</Line>	
+	</Node>
+	
+	
+	<Node Name="Gong_zhen1_wuGong12_d10" Gong="Gong_zhen1_wu">
+		<Esoterica>Magic_FenShenZhiShu</Esoterica>
+		<DisplayName>分神之法</DisplayName>
+		<Level>God</Level>
+		<Index>10</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<PreUnit>
+		<!--	<li></li>-->
+		</PreUnit>
+		<MutexUnit>
+		<!--	<li></li>-->
+		</MutexUnit>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<Skills>
+			<!--<li Name="" Level="1"/>-->
+		</Skills>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+	
+	<!--鸿蒙之阵-->
+	<Node Name="Gong_zhen1_wuGong1_e4" Gong="Gong_zhen1_wu">
+		<Esoterica>Esoterica_ZhenFa_22</Esoterica>
+		<DisplayName>鸿蒙之阵：天地开辟</DisplayName>
+		<Level>God2</Level>
+		<Index>4</Index>
+				<Layers>
+			<li>Gong_zhen1_wuGong12_d9_1</li>
+			<li>Gong_zhen1_wuGong12_d9_2</li>
+			<li>Gong_zhen1_wuGong12_d9_3</li>
+			<li>Gong_zhen1_wuGong12_d9_4</li>
+			<li>Gong_zhen1_wuGong12_d9_5</li>
+		</Layers>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<PreUnit>
+		<!--	<li></li>-->
+		</PreUnit>
+		<MutexUnit>
+		<!--	<li></li>-->
+		</MutexUnit>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<Skills>
+			<li Name="Zhen" Level="20"/>
+		</Skills>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+	
+	<Node Name="Gong_zhen1_wuGong12_d9_1" Gong="Gong_zhen1_wu">
+		<Esoterica>Esoterica_ZhenFa_23</Esoterica>
+		<DisplayName>鸿蒙之阵：时空衍生</DisplayName>	<!--东木分神书-->
+		<Level>None</Level>
+	</Node>
+	
+	<Node Name="Gong_zhen1_wuGong12_d9_2" Gong="Gong_zhen1_wu">
+		<Esoterica>Esoterica_ZhenFa_24</Esoterica>
+		<DisplayName>鸿蒙之阵：万灵生发</DisplayName>	<!--东木分神书-->
+		<Level>None</Level>
+	</Node>
+	<Node Name="Gong_zhen1_wuGong12_d9_3" Gong="Gong_zhen1_wu">
+		<Esoterica>Esoterica_ZhenFa_25</Esoterica>
+		<DisplayName>鸿蒙之阵：天地归寂</DisplayName>	<!--东木分神书-->
+		<Level>None</Level>
+	</Node>
+	<Node Name="Gong_zhen1_wuGong12_d9_4" Gong="Gong_zhen1_wu">
+		<Esoterica>Esoterica_ZhenFa_26</Esoterica>
+		<DisplayName>鸿蒙之阵：时空尽衰</DisplayName>	<!--东木分神书-->
+		<Level>None</Level>
+	</Node>
+	<Node Name="Gong_zhen1_wuGong12_d9_4" Gong="Gong_zhen1_wu">
+		<Esoterica>Esoterica_ZhenFa_27</Esoterica>
+		<DisplayName>鸿蒙之阵：万物陨灭</DisplayName>	<!--东木分神书-->
+		<Level>None</Level>
+	</Node>
+	
+	<!--鸿蒙之阵-->
+	
+	<!--第二列累了不做了-->
+	
+	
+</List></SkillTree> 
